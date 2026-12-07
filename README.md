@@ -2,10 +2,7 @@
 
 **Software Engineer** · Liverpool, UK
 
-I build and maintain full-stack web applications with React, TypeScript, Node.js and Laravel. I currently work at Clearer.io (Reviews.io), delivering features and fixes across a review-widget platform used by e-commerce merchants, with a focus on reliable integrations (Shopify, WooCommerce, Magento), REST APIs and well-tested releases.
-
-I'm looking for a Software Engineer role in the North West.
-
+I build and maintain full-stack web applications with React, TypeScript, Node.js and Laravel.
 [LinkedIn](https://www.linkedin.com/in/gilson-de-almeida/) · [Portfolio](https://meoportfolious-game.pages.dev) · grafael99@gmail.com
 
 ---
