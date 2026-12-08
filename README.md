@@ -1,6 +1,6 @@
 # Gilson de Almeida
 
-**Software Engineer** · Liverpool, UK
+**Software Engineer** 
 
 I build and maintain full-stack web applications with React, TypeScript, Node.js and Laravel.
 [LinkedIn](https://www.linkedin.com/in/gilson-de-almeida/) · [Portfolio](https://meoportfolious-game.pages.dev) · grafael99@gmail.com
